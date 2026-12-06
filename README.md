@@ -75,6 +75,7 @@ Pick your entry point based on the runtime you already have.
 * [Qwen blog: Qwen-Image-2.1](https://qwen.ai/blog?id=qwen-image-2.1): release notes with architecture and benchmark figures
 * [ComfyUI native workflow example](https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1): official ComfyUI tutorial
 * [ModelScope mirror](https://modelscope.cn/models/Qwen/Qwen-Image-2.1): official CN mirror
+* [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured global datasets with official toolkits for DeepSeek, Qwen Agent, and LobeChat.
 
 **Model facts worth knowing**
 
